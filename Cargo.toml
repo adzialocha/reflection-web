@@ -1,0 +1,22 @@
+[package]
+name = "reflection-web"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+axum = { version = "0.8.8", features = ["ws"] }
+axum-extra = { version = "0.12.5", features = ["typed-header"] }
+crossbeam = "0.8.4"
+crossbeam-channel = "0.5.15"
+ctrlc = "3.5.1"
+futures-util = "0.3.31"
+glib = { version = "0.21.5", features = ["v2_74"] }
+reflection-doc = { git = "https://github.com/p2panda/reflection", rev = "9d40412534e5c96e7f68023f4f477a0c0e8cb71d" }
+reflection-node = { git = "https://github.com/p2panda/reflection", rev = "9d40412534e5c96e7f68023f4f477a0c0e8cb71d" }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+tokio = { version = "1.49.0", features = ["macros", "rt"] }
+tower-http = { version = "0.6.8", features = ["fs", "trace", "tracing"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
